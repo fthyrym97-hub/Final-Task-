@@ -1,0 +1,124 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>الابتكار والتكنولوجيا - نجاح وفشل الشركات</title>
+<style>
+* { box-sizing: border-box; }
+body { font-family: 'Segoe UI', Tahoma, Arial, sans-serif; background: #fdf2f8; color: #333; margin: 0; line-height: 1.9; transition: 0.3s; }
+header { background: linear-gradient(135deg, #ec4899, #8b5cf6); color: white; text-align: center; padding: 40px 20px; }
+header h1 { font-size: 30px; margin-bottom: 10px; }
+header p { font-size: 18px; }
+button { background: white; color: #be185d; border: none; padding: 10px 20px; margin: 8px 5px; border-radius: 25px; font-size: 16px; font-weight: bold; cursor: pointer; }
+button:hover { background: #ffe4e6; }
+#welcomeMsg { font-size: 20px; font-weight: bold; margin-top: 10px; min-height: 28px; }
+main { max-width: 850px; margin: auto; padding: 20px; }
+.card { background: white; padding: 25px; margin-bottom: 20px; border-radius: 15px; box-shadow: 0 4px 15px rgba(0,0,0,0.08); }
+.card h2 { color: #be185d; font-size: 24px; }
+.card h3 { color: #7c3aed; }
+.card ul { padding-right: 20px; }
+table { width: 100%; border-collapse: collapse; margin: 15px 0; }
+th, td { border: 1px solid #fbcfe8; padding: 10px; text-align: center; }
+th { background: #fce7f3; color: #be185d; }
+.hidden { display: none; }
+footer { text-align: center; padding: 20px; background: #1f2937; color: white; }
+body.dark { background: #1f2937; color: #f3f4f6; }
+body.dark .card { background: #374151; color: white; }
+body.dark th { background: #4b5563; color: white; }
+@media (max-width: 600px) { header h1 { font-size: 22px; } .card { padding: 15px; } }
+</style>
+</head>
+<body>
+
+<header>
+<h1>الابتكار والتكنولوجيا مفتاح النجاح</h1>
+<p>دراسة بحثية عن نجاح وفشل الشركات في بيئة الأعمال</p>
+<button id="welcomeBtn">اضغط هنا للترحيب 👋</button>
+<p id="welcomeMsg"></p>
+<button id="themeBtn">🌙 تغيير لون الخلفية</button>
+</header>
+
+<main>
+<section class="card">
+<h2>المقدمة</h2>
+<p>يُعدّ الابتكار والتكنولوجيا مفتاح النجاح في بيئة الأعمال المصرية؛ فالشركات التي استطاعت الاستفادة من التكنولوجيا والابتكار حققت نجاحاً كبيراً، كما أن القيادة والإدارة الفعالة هما اللتان توجهان الشركات نحو النجاح وتساعدانها على التكيف مع التغيرات والتحديات.</p>
+<p>ويُعدّ بناء فرق عمل قوية وفعالة أمراً ضرورياً لتحقيق النجاح، إذ إن الثقافة المؤسسية التي تشجع على الابتكار والتعاون هي التي تساعد الشركات على تحقيق أهدافها.</p>
+</section>
+
+<section class="card">
+<h2>شركة كيبسي - نموذج للنجاح</h2>
+<p>تُعدّ شركة كيبسي من الشركات المصرية الناجحة التي استطاعت الاستفادة من التكنولوجيا لتقديم خدمات مالية رقمية آمنة وموثوقة. تأسست في عام 2014 وبدأت بتقديم خدمات الدفع الإلكتروني والتحويلات المالية.</p>
+<h3>أسباب النجاح:</h3>
+<ul>
+<li>فهم احتياجات السوق المصري، وخاصة المناطق التي تفتقر إلى الخدمات البنكية التقليدية.</li>
+<li>الاستفادة من التكنولوجيا لتقديم خدمات آمنة وموثوقة.</li>
+<li>بناء فرق عمل قوية وجذب أفضل الكفاءات.</li>
+<li>التكيف المستمر مع التغيرات في السوق.</li>
+</ul>
+<button class="toggleBtn" data-target="keepsi-more">إظهار / إخفاء التفاصيل</button>
+<div id="keepsi-more" class="hidden">
+<p><b>خدماتها:</b> الدفع الإلكتروني، التحويلات المالية، والحسابات الإلكترونية.</p>
+<p><b>أهميتها:</b> سهّلت المعاملات المالية، ودعمت الاقتصاد المصري، وخلقت فرص عمل للشباب.</p>
+</div>
+</section>
+
+<section class="card">
+<h2>شركة نوكيا - درس في الفشل</h2>
+<p>كانت شركة نوكيا رائدة في مجال الهواتف المحمولة، لكنها فشلت في التكيف مع التغيرات بعد ظهور الهواتف الذكية.</p>
+<h3>أسباب الفشل:</h3>
+<ul>
+<li>عدم فهم التغيرات المتسارعة في السوق.</li>
+<li>الاعتماد على نظام سيمبيان القديم.</li>
+<li>عدم الاستثمار في أنظمة أندرويد و iOS.</li>
+<li>المنافسة الشديدة من شركتي آبل وسامسونج.</li>
+</ul>
+<p>وفي عام 2013 اشترت شركة مايكروسوفت قطاع الهواتف المحمولة من نوكيا.</p>
+</section>
+
+<section class="card">
+<h2>شركة كوداك - درس في الفشل</h2>
+<p>تأسست شركة كوداك عام 1888 وكانت رائدة التصوير الفوتوغرافي، حيث استحوذت على أكثر من 80% من حصة السوق.</p>
+<h3>أسباب الفشل:</h3>
+<ul>
+<li>الفشل في استيعاب التحول نحو التصوير الرقمي.</li>
+<li>الاعتماد المستمر على الفيلم الفوتوغرافي التقليدي.</li>
+<li>عدم الاستثمار في التكنولوجيا الرقمية.</li>
+<li>البطء في اتخاذ القرارات الاستراتيجية.</li>
+</ul>
+<p><b>النتيجة:</b> أعلنت إفلاسها عام 2012.</p>
+</section>
+
+<section class="card">
+<h2>الخاتمة والدروس المستفادة</h2>
+<table>
+<tr><th>الشركة</th><th>النتيجة</th><th>الدرس المستفاد</th></tr>
+<tr><td>كيبسي</td><td>نجاح</td><td>الابتكار + فهم السوق</td></tr>
+<tr><td>نوكيا</td><td>فشل</td><td>عدم التكيف</td></tr>
+<tr><td>كوداك</td><td>إفلاس</td><td>تجاهل التكنولوجيا الجديدة</td></tr>
+</table>
+<p><b>الخلاصة:</b> التكيف مع التغيرات، الاستثمار في التكنولوجيا، وسرعة اتخاذ القرار هي أساس بقاء أي شركة.</p>
+</section>
+</main>
+
+<footer>
+<p>إعداد: ريم | إشراف: د / مها زغلول 💗</p>
+</footer>
+
+<script>
+document.getElementById("welcomeBtn").addEventListener("click", function() {
+  document.getElementById("welcomeMsg").textContent = "أهلاً بكِ في موقعي 💗 نورتِ، أتمنى أن ينال البحث إعجابكِ!";
+});
+document.getElementById("themeBtn").addEventListener("click", function() {
+  document.body.classList.toggle("dark");
+});
+document.querySelectorAll(".toggleBtn").forEach(function(btn) {
+  btn.addEventListener("click", function() {
+    let target = document.getElementById(btn.getAttribute("data-target"));
+    target.classList.toggle("hidden");
+  });
+});
+</script>
+</body>
+</html>
+  
